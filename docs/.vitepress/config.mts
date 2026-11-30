@@ -84,7 +84,7 @@ export default withPwa(defineConfig({
     // 网站左侧的分类侧边栏
     sidebar: [
       {
-        text: '🤖 AI 与智能体 (86)',
+        text: '🤖 AI 与智能体 (87)',
         collapsed: false,
         items: [
           { text: 'Jellyfish — AI 短剧生产工作台', link: '/tools/wx_20260518005533' },
@@ -172,7 +172,8 @@ export default withPwa(defineConfig({
           { text: 'OpenMausBot — 多Bot协作桌面端', link: '/tools/wx_20261126231549' },
           { text: 'PiBot — 多Agent团队桌面端', link: '/tools/wx_20261126231757' },
           { text: 'Heretic — 模型全自动去审查', link: '/tools/wx_20261126231908' },
-          { text: 'MuseLink — Muse本地连接器', link: '/tools/wx_20261130232431' }
+          { text: 'MuseLink — Muse本地连接器', link: '/tools/wx_20261130232431' },
+          { text: 'Orca — 开源AI Agent IDE', link: '/tools/wx_20261130234311' }
         ]
       },
       {
@@ -247,7 +248,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '📂 实用与提效 (37)',
+        text: '📂 实用与提效 (36)',
         collapsed: false,
         items: [
           { text: 'Stirling-PDF — 全能 PDF 工具箱', link: '/tools/stirling-pdf' },
@@ -285,8 +286,7 @@ export default withPwa(defineConfig({
           { text: 'FluentRead — 开源双语阅读扩展', link: '/tools/wx_20261126231048' },
           { text: 'Google Maps Scraper — 地图数据采集', link: '/tools/wx_20261126231446' },
           { text: 'Fox — Markdown AI 伴读工具', link: '/tools/wx_20261126231652' },
-          { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' },
-          { text: 'Orca：YC 孵化的开源 A', link: '/tools/wx_20261130234311' }
+          { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' }
         ]
       },
       {

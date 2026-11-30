@@ -98,8 +98,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Goose — 本地 AI 代理**](/tools/goose.html)：Block 出品的开源 AI Agent：不只是代码补全，而是能在你的机器上自主完成安装、执行、编辑和测试全流程的智能助手。
 - [**Hermes Agent — 开源 AI 代理**](/tools/hermes-agent.html)：搭载长程记忆存储与技能成长系统，能够跨平台接驳 MCP 的下一代开源 Agent 框架。
 
-## 🛠️ 系统与运维 (37)
+## 🛠️ 系统与运维 (38)
 
+- [**xnulinux — Linux原生跑macOS**](/tools/wx_20261130233239.html)：将 XNU 内核编译为 Linux 内核模块，无需 Hypervisor 即可在 Linux 上原生运行 macOS 用户态与桌面
 - [**Neko Master — 网关流量仪表盘**](/tools/wx_20261111124333.html)：面向 Clash/OpenClash/Surge 网关的实时网络流量可视化与多维分析仪表盘，支持 SQLite 与 ClickHouse 双存储及多网关聚合。
 - [**Beszel — 极简自托管监控**](/tools/wx_20261111124059.html)：基于 Go 与 PocketBase 的极简自托管服务器监控系统，单容器即包含多节点仪表盘、Docker 容器统计、内置 Web 终端与多渠道告警。
 - [**Aerial — tvOS 风格桌面**](/tools/wx_20261111123102.html)：专为国产智能电视打造的开源 tvOS 风格无广告桌面，支持一行 ADB 脚本安装、开机自动接管、手机扫码配网及 HDMI 信号源直达。
@@ -159,9 +160,8 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Memos — 碎片化灵感笔记**](/tools/memos.html)：轻量的带有本地数据主权的碎片化灵感速记与状态共享引擎。
 - [**Outline — 团队 Wiki 知识库**](/tools/outline.html)：开源且美观的团队 Wiki 与知识库平台，完美适配现代协作工作流。
 
-## 📂 实用与提效 (37)
+## 📂 实用与提效 (36)
 
-- [**xnulinux：把 XNU**](/tools/wx_20261130233239.html)：来自 YourwayAI 的优选资源与文章推荐
 - [**Mister Download Manager — Rust版IDM**](/tools/wx_20261126232018.html)：纯 Rust 从零重写的开源下载管理器，像素级复刻 IDM 界面，支持 HTTP/BT/视频三合一与多连接加速
 - [**Fox — Markdown AI 伴读工具**](/tools/wx_20261126231652.html)：yourwayai 开源的 Markdown AI 伴读工具，提供 Zed 分栏阅读、零复制划选提问与透明 Token 预算管理
 - [**Google Maps Scraper — 地图数据采集**](/tools/wx_20261126231446.html)：用 Go 编写的开源 Google Maps 数据采集工具，支持 CLI、Web UI、REST API、SaaS 部署与 AI Agent Skill 原生集成

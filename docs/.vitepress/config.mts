@@ -176,7 +176,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '🛠️ 系统与运维 (37)',
+        text: '🛠️ 系统与运维 (38)',
         collapsed: false,
         items: [
           { text: '3x-ui — Xray 协议面板', link: '/tools/3x-ui' },
@@ -215,7 +215,8 @@ export default withPwa(defineConfig({
           { text: 'Komari — 轻量监控与Web终端', link: '/tools/wx_20261111122237' },
           { text: 'Aerial — tvOS 风格桌面', link: '/tools/wx_20261111123102' },
           { text: 'Beszel — 极简自托管监控', link: '/tools/wx_20261111124059' },
-          { text: 'Neko Master — 网关流量仪表盘', link: '/tools/wx_20261111124333' }
+          { text: 'Neko Master — 网关流量仪表盘', link: '/tools/wx_20261111124333' },
+          { text: 'xnulinux — Linux原生跑macOS', link: '/tools/wx_20261130233239' }
         ]
       },
       {
@@ -246,7 +247,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '📂 实用与提效 (37)',
+        text: '📂 实用与提效 (36)',
         collapsed: false,
         items: [
           { text: 'Stirling-PDF — 全能 PDF 工具箱', link: '/tools/stirling-pdf' },
@@ -284,8 +285,7 @@ export default withPwa(defineConfig({
           { text: 'FluentRead — 开源双语阅读扩展', link: '/tools/wx_20261126231048' },
           { text: 'Google Maps Scraper — 地图数据采集', link: '/tools/wx_20261126231446' },
           { text: 'Fox — Markdown AI 伴读工具', link: '/tools/wx_20261126231652' },
-          { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' },
-          { text: 'xnulinux：把 XNU ', link: '/tools/wx_20261130233239' }
+          { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' }
         ]
       },
       {

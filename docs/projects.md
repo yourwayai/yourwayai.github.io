@@ -100,8 +100,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Goose — 本地 AI 代理**](/tools/goose.html)：Block 出品的开源 AI Agent：不只是代码补全，而是能在你的机器上自主完成安装、执行、编辑和测试全流程的智能助手。
 - [**Hermes Agent — 开源 AI 代理**](/tools/hermes-agent.html)：搭载长程记忆存储与技能成长系统，能够跨平台接驳 MCP 的下一代开源 Agent 框架。
 
-## 🛠️ 系统与运维 (41)
+## 🛠️ 系统与运维 (42)
 
+- [**OpenObserve — Rust开源可观测平台**](/tools/wx_20261211220525.html)：Rust 重写的开源可观测性平台，采用 Parquet + S3 原生架构与 OpenTelemetry 支持，大幅降低存储成本
 - [**OpenScreens — 苹果生态远程桌面**](/tools/wx_20261211215646.html)：面向 Mac/iPhone/iPad 的开源远程桌面客户端，支持 Apple High Performance 模式、VNC、Tailscale/SSH 隧道与 SFTP
 - [**Sea-Otter — AI开发环境体检清理**](/tools/wx_20261211215339.html)：yourwayai 开源的 AI 时代开发者环境体检与精细化清理工具，支持四级安全矩阵、端侧模型瘦身与原子隔离回滚
 - [**CrossDesk — 开源跨平台远程桌面**](/tools/wx_20261130234557.html)：C++ 从零重写的轻量级开源远程桌面，支持 Web/终端/手机全端连接、DeskHub 多设备墙、自托管与 MCP AI 控制
@@ -166,9 +167,8 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Memos — 碎片化灵感笔记**](/tools/memos.html)：轻量的带有本地数据主权的碎片化灵感速记与状态共享引擎。
 - [**Outline — 团队 Wiki 知识库**](/tools/outline.html)：开源且美观的团队 Wiki 与知识库平台，完美适配现代协作工作流。
 
-## 📂 实用与提效 (38)
+## 📂 实用与提效 (37)
 
-- [**OpenObserve：Rus**](/tools/wx_20261211220525.html)：来自 YourwayAI 的优选资源与文章推荐
 - [**文译 Wenyi — 长篇小说AI翻译**](/tools/wx_20261211215848.html)：开源长文本与小说 AI 翻译桌面工具，支持全书语境构建、术语一致性检测、三稿流水线与证据驱动复核
 - [**Mister Download Manager — Rust版IDM**](/tools/wx_20261126232018.html)：纯 Rust 从零重写的开源下载管理器，像素级复刻 IDM 界面，支持 HTTP/BT/视频三合一与多连接加速
 - [**Fox — Markdown AI 伴读工具**](/tools/wx_20261126231652.html)：yourwayai 开源的 Markdown AI 伴读工具，提供 Zed 分栏阅读、零复制划选提问与透明 Token 预算管理

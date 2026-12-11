@@ -290,7 +290,7 @@ export default withPwa(defineConfig({
           { text: 'Google Maps Scraper — 地图数据采集', link: '/tools/wx_20261126231446' },
           { text: 'Fox — Markdown AI 伴读工具', link: '/tools/wx_20261126231652' },
           { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' },
-          { text: '翻译长篇小说总是前后矛盾、术语', link: '/tools/wx_20261211215848' }
+          { text: '文译 Wenyi — 长篇小说AI翻译', link: '/tools/wx_20261211215848' }
         ]
       },
       {

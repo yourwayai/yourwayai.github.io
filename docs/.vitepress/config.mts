@@ -250,7 +250,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '📂 实用与提效 (37)',
+        text: '📂 实用与提效 (36)',
         collapsed: false,
         items: [
           { text: 'Stirling-PDF — 全能 PDF 工具箱', link: '/tools/stirling-pdf' },
@@ -288,8 +288,7 @@ export default withPwa(defineConfig({
           { text: 'FluentRead — 开源双语阅读扩展', link: '/tools/wx_20261126231048' },
           { text: 'Google Maps Scraper — 地图数据采集', link: '/tools/wx_20261126231446' },
           { text: 'Fox — Markdown AI 伴读工具', link: '/tools/wx_20261126231652' },
-          { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' },
-          { text: 'Rune：原生 GPU 渲染的', link: '/tools/wx_20261211215500' }
+          { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' }
         ]
       },
       {
@@ -304,7 +303,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '🎨 设计与极客 (12)',
+        text: '🎨 设计与极客 (13)',
         collapsed: false,
         items: [
           { text: 'Penpot — 开源设计工具', link: '/tools/penpot' },
@@ -318,7 +317,8 @@ export default withPwa(defineConfig({
           { text: 'Mitosis — 跨框架前端组件编译器', link: '/tools/wx_20260922150202' },
           { text: 'kumo — Cloudflare 开源设计系统', link: '/tools/wx_20260922150348' },
           { text: 'bolt-slides — 交互式 React 幻灯片框架', link: '/tools/wx_20261005114716' },
-          { text: 'SeeCode — AI 原生图表渲染引擎', link: '/tools/wx_20261030000656' }
+          { text: 'SeeCode — AI 原生图表渲染引擎', link: '/tools/wx_20261030000656' },
+          { text: 'Rune — 原生GPU渲染Rust UI', link: '/tools/wx_20261211215500' }
         ]
       },
       {

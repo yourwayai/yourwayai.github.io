@@ -165,8 +165,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Memos — 碎片化灵感笔记**](/tools/memos.html)：轻量的带有本地数据主权的碎片化灵感速记与状态共享引擎。
 - [**Outline — 团队 Wiki 知识库**](/tools/outline.html)：开源且美观的团队 Wiki 与知识库平台，完美适配现代协作工作流。
 
-## 📂 实用与提效 (37)
+## 📂 实用与提效 (38)
 
+- [**mem0 发布新一代记忆算法：**](/tools/wx_20261211220406.html)：来自 YourwayAI 的优选资源与文章推荐
 - [**文译 Wenyi — 长篇小说AI翻译**](/tools/wx_20261211215848.html)：开源长文本与小说 AI 翻译桌面工具，支持全书语境构建、术语一致性检测、三稿流水线与证据驱动复核
 - [**Mister Download Manager — Rust版IDM**](/tools/wx_20261126232018.html)：纯 Rust 从零重写的开源下载管理器，像素级复刻 IDM 界面，支持 HTTP/BT/视频三合一与多连接加速
 - [**Fox — Markdown AI 伴读工具**](/tools/wx_20261126231652.html)：yourwayai 开源的 Markdown AI 伴读工具，提供 Zed 分栏阅读、零复制划选提问与透明 Token 预算管理

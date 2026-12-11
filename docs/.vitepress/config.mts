@@ -224,14 +224,15 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '🔒 安全与隐私 (5)',
+        text: '🔒 安全与隐私 (6)',
         collapsed: false,
         items: [
           { text: '2FAuth — 自托管 2FA 令牌', link: '/tools/2fauth' },
           { text: 'Vaultwarden — 轻量级密码库', link: '/tools/wx_20260511214924' },
           { text: 'Fcitx5 — 开源输入法', link: '/tools/wx_20260518005748' },
           { text: 'Bumblebee — 开源安全扫描工具', link: '/tools/wx_20260530171127' },
-          { text: 'Nyxis — 授权安全后端框架', link: '/tools/wx_20261111122820' }
+          { text: 'Nyxis — 授权安全后端框架', link: '/tools/wx_20261111122820' },
+          { text: 'Nutcracker — 本地API Key管家', link: '/tools/wx_20261211220022' }
         ]
       },
       {
@@ -251,7 +252,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '📂 实用与提效 (38)',
+        text: '📂 实用与提效 (37)',
         collapsed: false,
         items: [
           { text: 'Stirling-PDF — 全能 PDF 工具箱', link: '/tools/stirling-pdf' },
@@ -290,8 +291,7 @@ export default withPwa(defineConfig({
           { text: 'Google Maps Scraper — 地图数据采集', link: '/tools/wx_20261126231446' },
           { text: 'Fox — Markdown AI 伴读工具', link: '/tools/wx_20261126231652' },
           { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' },
-          { text: '文译 Wenyi — 长篇小说AI翻译', link: '/tools/wx_20261211215848' },
-          { text: 'Nutcracker：your', link: '/tools/wx_20261211220022' }
+          { text: '文译 Wenyi — 长篇小说AI翻译', link: '/tools/wx_20261211215848' }
         ]
       },
       {

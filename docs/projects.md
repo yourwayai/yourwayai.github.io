@@ -143,8 +143,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**FluentFlyout — 电池弹窗美化**](/tools/fluentflyout.html)：Windows 11 上最美的开源媒体浮层应用，完美融合 Fluent 2 设计语言，比微软官方做得更好。
 - [**3x-ui — Xray 协议面板**](/tools/3x-ui.html)：支持目前最全代理通信协议与多出口配置的极客首选自建节点管理系统。
 
-## 🔒 安全与隐私 (5)
+## 🔒 安全与隐私 (6)
 
+- [**Nutcracker — 本地API Key管家**](/tools/wx_20261211220022.html)：yourwayai 开源的原生桌面 API Key 管家，基于 Tauri v2 + Rust 实现 AES-256-GCM 加密与零云锁定
 - [**Nyxis — 授权安全后端框架**](/tools/wx_20261111122820.html)：基于 Lean 4 与 Cedar 策略语言构建的授权安全后端框架，在编译期通过内核形式化证明杜绝越权访问与数据泄露。
 - [**Bumblebee — 开源安全扫描工具**](/tools/wx_20260530171127.html)：Perplexity开源Bumblebee：AI搜索巨头内部御用外挂，一行代码排查开发机隐藏风险！
 - [**Fcitx5 — 开源输入法**](/tools/wx_20260518005748.html)：GitHub热榜Fcitx5 for Android：硬核开源输入法，告别隐私泄露与臃肿广告！
@@ -164,9 +165,8 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Memos — 碎片化灵感笔记**](/tools/memos.html)：轻量的带有本地数据主权的碎片化灵感速记与状态共享引擎。
 - [**Outline — 团队 Wiki 知识库**](/tools/outline.html)：开源且美观的团队 Wiki 与知识库平台，完美适配现代协作工作流。
 
-## 📂 实用与提效 (38)
+## 📂 实用与提效 (37)
 
-- [**Nutcracker：your**](/tools/wx_20261211220022.html)：来自 YourwayAI 的优选资源与文章推荐
 - [**文译 Wenyi — 长篇小说AI翻译**](/tools/wx_20261211215848.html)：开源长文本与小说 AI 翻译桌面工具，支持全书语境构建、术语一致性检测、三稿流水线与证据驱动复核
 - [**Mister Download Manager — Rust版IDM**](/tools/wx_20261126232018.html)：纯 Rust 从零重写的开源下载管理器，像素级复刻 IDM 界面，支持 HTTP/BT/视频三合一与多连接加速
 - [**Fox — Markdown AI 伴读工具**](/tools/wx_20261126231652.html)：yourwayai 开源的 Markdown AI 伴读工具，提供 Zed 分栏阅读、零复制划选提问与透明 Token 预算管理

@@ -184,7 +184,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '🛠️ 系统与运维 (42)',
+        text: '🛠️ 系统与运维 (43)',
         collapsed: false,
         items: [
           { text: '3x-ui — Xray 协议面板', link: '/tools/3x-ui' },
@@ -228,7 +228,8 @@ export default withPwa(defineConfig({
           { text: 'CrossDesk — 开源跨平台远程桌面', link: '/tools/wx_20261130234557' },
           { text: 'Sea-Otter — AI开发环境体检清理', link: '/tools/wx_20261211215339' },
           { text: 'OpenScreens — 苹果生态远程桌面', link: '/tools/wx_20261211215646' },
-          { text: 'Pit-Viper — 256MB小鸡专用轻量监控', link: '/tools/wx_20261217193537' }
+          { text: 'Pit-Viper — 256MB小鸡专用轻量监控', link: '/tools/wx_20261217193537' },
+          { text: 'rustnet — 终端网络监控与归因', link: '/tools/wx_20261217200000' }
         ]
       },
       {
@@ -260,7 +261,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '📂 实用与提效 (39)',
+        text: '📂 实用与提效 (38)',
         collapsed: false,
         items: [
           { text: 'Stirling-PDF — 全能 PDF 工具箱', link: '/tools/stirling-pdf' },
@@ -300,8 +301,7 @@ export default withPwa(defineConfig({
           { text: 'Fox — Markdown AI 伴读工具', link: '/tools/wx_20261126231652' },
           { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' },
           { text: '文译 Wenyi — 长篇小说AI翻译', link: '/tools/wx_20261211215848' },
-          { text: 'pdf2epub-ai — 扫描PDF转EPUB 3', link: '/tools/wx_20261217194011' },
-          { text: 'rustnet：eBPF/PK', link: '/tools/wx_20261217200000' }
+          { text: 'pdf2epub-ai — 扫描PDF转EPUB 3', link: '/tools/wx_20261217194011' }
         ]
       },
       {

@@ -9,8 +9,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 
 ---
 
-## 🤖 AI 与智能体 (89)
+## 🤖 AI 与智能体 (90)
 
+- [**Apple Design Skill — 苹果设计技能包**](/tools/wx_20261217185946.html)：将 123 页 Apple 官方 HIG 指南封装为 AI Agent 技能包，支持 7 大跨平台框架映射与 App Store 审核审计
 - [**LlamaFactory — 零代码大模型微调**](/tools/wx_20261211220637.html)：统一高效微调 100+ 大语言模型与视觉语言模型的开源框架，支持零代码 WebUI、QLoRA、DeepSpeed 与 vLLM 推理
 - [**mem0 — AI长期记忆层基础设施**](/tools/wx_20261211220406.html)：AI 智能体长期记忆层基础设施，v3 新一代记忆算法支持单遍 ADD-only 提取、实体链接与多信号检索
 - [**Orca — 开源AI Agent IDE**](/tools/wx_20261130234311.html)：YC 孵化的开源 AI Agent IDE，自带订阅运行 Claude/Codex/Grok，支持多 Worker 编排、Worktrees 隔离与手机端批审
@@ -168,9 +169,8 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Memos — 碎片化灵感笔记**](/tools/memos.html)：轻量的带有本地数据主权的碎片化灵感速记与状态共享引擎。
 - [**Outline — 团队 Wiki 知识库**](/tools/outline.html)：开源且美观的团队 Wiki 与知识库平台，完美适配现代协作工作流。
 
-## 📂 实用与提效 (38)
+## 📂 实用与提效 (37)
 
-- [**Apple Design Sk**](/tools/wx_20261217185946.html)：来自 YourwayAI 的优选资源与文章推荐
 - [**文译 Wenyi — 长篇小说AI翻译**](/tools/wx_20261211215848.html)：开源长文本与小说 AI 翻译桌面工具，支持全书语境构建、术语一致性检测、三稿流水线与证据驱动复核
 - [**Mister Download Manager — Rust版IDM**](/tools/wx_20261126232018.html)：纯 Rust 从零重写的开源下载管理器，像素级复刻 IDM 界面，支持 HTTP/BT/视频三合一与多连接加速
 - [**Fox — Markdown AI 伴读工具**](/tools/wx_20261126231652.html)：yourwayai 开源的 Markdown AI 伴读工具，提供 Zed 分栏阅读、零复制划选提问与透明 Token 预算管理

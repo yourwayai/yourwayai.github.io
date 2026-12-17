@@ -256,7 +256,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '📂 实用与提效 (37)',
+        text: '📂 实用与提效 (38)',
         collapsed: false,
         items: [
           { text: 'Stirling-PDF — 全能 PDF 工具箱', link: '/tools/stirling-pdf' },
@@ -295,7 +295,8 @@ export default withPwa(defineConfig({
           { text: 'Google Maps Scraper — 地图数据采集', link: '/tools/wx_20261126231446' },
           { text: 'Fox — Markdown AI 伴读工具', link: '/tools/wx_20261126231652' },
           { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' },
-          { text: '文译 Wenyi — 长篇小说AI翻译', link: '/tools/wx_20261211215848' }
+          { text: '文译 Wenyi — 长篇小说AI翻译', link: '/tools/wx_20261211215848' },
+          { text: 'firecrawl 开源 yo', link: '/tools/wx_20261217193301' }
         ]
       },
       {

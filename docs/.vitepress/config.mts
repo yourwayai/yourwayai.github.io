@@ -182,7 +182,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '🛠️ 系统与运维 (41)',
+        text: '🛠️ 系统与运维 (42)',
         collapsed: false,
         items: [
           { text: '3x-ui — Xray 协议面板', link: '/tools/3x-ui' },
@@ -225,7 +225,8 @@ export default withPwa(defineConfig({
           { text: 'xnulinux — Linux原生跑macOS', link: '/tools/wx_20261130233239' },
           { text: 'CrossDesk — 开源跨平台远程桌面', link: '/tools/wx_20261130234557' },
           { text: 'Sea-Otter — AI开发环境体检清理', link: '/tools/wx_20261211215339' },
-          { text: 'OpenScreens — 苹果生态远程桌面', link: '/tools/wx_20261211215646' }
+          { text: 'OpenScreens — 苹果生态远程桌面', link: '/tools/wx_20261211215646' },
+          { text: 'Pit-Viper — 256MB小鸡专用轻量监控', link: '/tools/wx_20261217193537' }
         ]
       },
       {
@@ -257,7 +258,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '📂 实用与提效 (38)',
+        text: '📂 实用与提效 (37)',
         collapsed: false,
         items: [
           { text: 'Stirling-PDF — 全能 PDF 工具箱', link: '/tools/stirling-pdf' },
@@ -296,8 +297,7 @@ export default withPwa(defineConfig({
           { text: 'Google Maps Scraper — 地图数据采集', link: '/tools/wx_20261126231446' },
           { text: 'Fox — Markdown AI 伴读工具', link: '/tools/wx_20261126231652' },
           { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' },
-          { text: '文译 Wenyi — 长篇小说AI翻译', link: '/tools/wx_20261211215848' },
-          { text: 'yourwayai 开源 Pi', link: '/tools/wx_20261217193537' }
+          { text: '文译 Wenyi — 长篇小说AI翻译', link: '/tools/wx_20261211215848' }
         ]
       },
       {

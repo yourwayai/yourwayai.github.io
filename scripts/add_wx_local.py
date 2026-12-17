@@ -134,22 +134,15 @@ def categorize_article(info):
     print("Determining category, short title, and description using NVIDIA LLM...")
     
     prompt = f"""
-    Analyze the following markdown content of a WeChat article.
-    1. Determine the most appropriate category from this exact list: {', '.join(categories)}.
-       If it's an open-source project/tool, select the matching category. If unsure, default to '📂 实用与提效'.
-    2. Generate a highly concise sidebar title for this article in the format 'ProjectName — Subtitle'.
-       - For open-source tools, use 'ToolName — Short Description' (e.g., 'Ghost — 开源博客系统').
-       - For articles/columns, use 'Keyword — Short Description' (e.g., 'AI 订阅 — 支付宝付款攻略').
-       - Maximum length: 15-20 characters.
-    3. Generate a dynamic, engaging, SEO-friendly short description (50-100 characters) in Chinese summarizing the key value or content of the article.
-    
-    Return ONLY a valid JSON object matching this schema exactly, nothing else:
-    {{
-      "category": "the chosen category",
-      "short_title": "The generated short title",
-      "description": "The generated short description"
-    }}
-    
+    Analyze the following WeChat article and output ONLY a JSON object.
+
+    Rules:
+    - "category" MUST be exactly one string copied verbatim from this list (including emoji), no other value allowed:
+    {json.dumps(categories, ensure_ascii=False)}
+    - "short_title" format 'ProjectName — Subtitle', max 20 characters.
+    - "description" 50-100 Chinese characters, SEO friendly.
+    - Output nothing except the JSON object, e.g. {{"category": "🛠️ 系统与运维", "short_title": "Name — 描述", "description": "..."}}
+
     Article Title: {info['title']}
     Content Snippet:
     {info['markdown'][:2500]}
@@ -161,12 +154,12 @@ def categorize_article(info):
     }
     
     payload = {
-        "model": "google/gemma-4-31b-it",
+        "model": "qwen/qwen4-35b-a3b",
         "messages": [
             {"role": "user", "content": prompt}
         ],
         "temperature": 0.1,
-        "max_tokens": 250
+        "max_tokens": 1000
     }
     
     try:
@@ -184,7 +177,7 @@ def categorize_article(info):
         short_title = result.get('short_title', info['title'][:15])
         description = result.get('description', f"来自 {info['author']} 的优选资源与文章推荐")
         
-        valid_cat = cat if any(c in cat for c in categories) else '📂 实用与提效'
+        valid_cat = cat if cat in categories else '📂 实用与提效'
         print(f"AI Category Selected: {valid_cat}, Short Title: {short_title}")
         return valid_cat, short_title, description
     except Exception as e:

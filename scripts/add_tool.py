@@ -168,12 +168,12 @@ Important Instructions:
     }
     
     payload = {
-        "model": "google/gemma-4-31b-it",
+        "model": "qwen/qwen4-35b-a3b",
         "messages": [
             {"role": "user", "content": prompt}
         ],
         "temperature": 0.2,
-        "max_tokens": 2048
+        "max_tokens": 4096
     }
     
     try:

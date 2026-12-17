@@ -299,7 +299,7 @@ export default withPwa(defineConfig({
           { text: 'Fox — Markdown AI 伴读工具', link: '/tools/wx_20261126231652' },
           { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' },
           { text: '文译 Wenyi — 长篇小说AI翻译', link: '/tools/wx_20261211215848' },
-          { text: 'pdf2epub-ai：快速视', link: '/tools/wx_20261217194011' }
+          { text: 'pdf2epub-ai — 扫描PDF转EPUB 3', link: '/tools/wx_20261217194011' }
         ]
       },
       {

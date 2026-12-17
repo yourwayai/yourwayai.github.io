@@ -120,7 +120,7 @@ onMounted(async () => {
       const data = await res.json()
       stars.value = data.stargazers_count
       forks.value = data.forks_count
-      if (data.license) license.value = data.license.spdx_id
+      if (data.license && data.license.spdx_id && data.license.spdx_id !== 'NOASSERTION') license.value = data.license.spdx_id
       pushedAt.value = data.pushed_at
     }
     

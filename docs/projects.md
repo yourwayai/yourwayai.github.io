@@ -9,8 +9,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 
 ---
 
-## 🤖 AI 与智能体 (94)
+## 🤖 AI 与智能体 (95)
 
+- [**Orchestrator — 编码Agent编排看板**](/tools/wx_20261217194605.html)：开源桌面工作区，为 25+ 编码 Agent 提供看板、Git Worktree 隔离、CI/Review 自动路由与手机遥控，把任务一路管到合并 PR
 - [**Magnitude — 消费级硬件跑 MoE**](/tools/wx_20261217193756.html)：开源 Rust 推理引擎：把稀疏 MoE 模型切成专家切片，在 GPU 显存、内存与 NVMe SSD 三级存储间流式调度，让普通 Mac/PC 也能跑 671B 大模型
 - [**yoji — 键盘驱动的 AI 工作台**](/tools/wx_20261217193301.html)：firecrawl 开源的桌面工作台，把任务、日历、Slack/Asana 收件箱和 AI Agent 聚合进一个键盘驱动的窗口，后端 Convex 可自建、数据完全自控
 - [**LoopForge — 编码Agent交付流水线**](/tools/wx_20261217190329.html)：腾讯开源的自托管编码 Agent 交付编排平台，支持角色分工、Docker 沙箱隔离、人工确认闸与全链路留痕
@@ -174,9 +175,8 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Memos — 碎片化灵感笔记**](/tools/memos.html)：轻量的带有本地数据主权的碎片化灵感速记与状态共享引擎。
 - [**Outline — 团队 Wiki 知识库**](/tools/outline.html)：开源且美观的团队 Wiki 与知识库平台，完美适配现代协作工作流。
 
-## 📂 实用与提效 (39)
+## 📂 实用与提效 (38)
 
-- [**Orchestrator.in**](/tools/wx_20261217194605.html)：来自 YourwayAI 的优选资源与文章推荐
 - [**pdf2epub-ai — 扫描PDF转EPUB 3**](/tools/wx_20261217194011.html)：开源 PDF 转可重排 EPUB 3 工具：快速视觉管线处理版式，可选视觉 LLM 逐页复核，专治跨页插图、页眉页脚与扫描版老书
 - [**文译 Wenyi — 长篇小说AI翻译**](/tools/wx_20261211215848.html)：开源长文本与小说 AI 翻译桌面工具，支持全书语境构建、术语一致性检测、三稿流水线与证据驱动复核
 - [**Mister Download Manager — Rust版IDM**](/tools/wx_20261126232018.html)：纯 Rust 从零重写的开源下载管理器，像素级复刻 IDM 界面，支持 HTTP/BT/视频三合一与多连接加速

@@ -84,7 +84,7 @@ export default withPwa(defineConfig({
     // 网站左侧的分类侧边栏
     sidebar: [
       {
-        text: '🤖 AI 与智能体 (93)',
+        text: '🤖 AI 与智能体 (94)',
         collapsed: false,
         items: [
           { text: 'Jellyfish — AI 短剧生产工作台', link: '/tools/wx_20260518005533' },
@@ -179,7 +179,8 @@ export default withPwa(defineConfig({
           { text: 'mcpfs — MCP挂载为本地文件系统', link: '/tools/wx_20261217190201' },
           { text: 'LoopForge — 编码Agent交付流水线', link: '/tools/wx_20261217190329' },
           { text: 'yoji — 键盘驱动的 AI 工作台', link: '/tools/wx_20261217193301' },
-          { text: 'Magnitude — 消费级硬件跑 MoE', link: '/tools/wx_20261217193756' }
+          { text: 'Magnitude — 消费级硬件跑 MoE', link: '/tools/wx_20261217193756' },
+          { text: 'Orchestrator — 编码Agent编排看板', link: '/tools/wx_20261217194605' }
         ]
       },
       {
@@ -259,7 +260,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '📂 实用与提效 (39)',
+        text: '📂 实用与提效 (38)',
         collapsed: false,
         items: [
           { text: 'Stirling-PDF — 全能 PDF 工具箱', link: '/tools/stirling-pdf' },
@@ -299,8 +300,7 @@ export default withPwa(defineConfig({
           { text: 'Fox — Markdown AI 伴读工具', link: '/tools/wx_20261126231652' },
           { text: 'Mister Download Manager — Rust版IDM', link: '/tools/wx_20261126232018' },
           { text: '文译 Wenyi — 长篇小说AI翻译', link: '/tools/wx_20261211215848' },
-          { text: 'pdf2epub-ai — 扫描PDF转EPUB 3', link: '/tools/wx_20261217194011' },
-          { text: 'Orchestrator.in', link: '/tools/wx_20261217194605' }
+          { text: 'pdf2epub-ai — 扫描PDF转EPUB 3', link: '/tools/wx_20261217194011' }
         ]
       },
       {

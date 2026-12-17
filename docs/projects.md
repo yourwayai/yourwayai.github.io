@@ -9,8 +9,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 
 ---
 
-## 🤖 AI 与智能体 (93)
+## 🤖 AI 与智能体 (94)
 
+- [**Magnitude — 消费级硬件跑 MoE**](/tools/wx_20261217193756.html)：开源 Rust 推理引擎：把稀疏 MoE 模型切成专家切片，在 GPU 显存、内存与 NVMe SSD 三级存储间流式调度，让普通 Mac/PC 也能跑 671B 大模型
 - [**yoji — 键盘驱动的 AI 工作台**](/tools/wx_20261217193301.html)：firecrawl 开源的桌面工作台，把任务、日历、Slack/Asana 收件箱和 AI Agent 聚合进一个键盘驱动的窗口，后端 Convex 可自建、数据完全自控
 - [**LoopForge — 编码Agent交付流水线**](/tools/wx_20261217190329.html)：腾讯开源的自托管编码 Agent 交付编排平台，支持角色分工、Docker 沙箱隔离、人工确认闸与全链路留痕
 - [**mcpfs — MCP挂载为本地文件系统**](/tools/wx_20261217190201.html)：OpenAI 开源的 Rust 工具，通过 Linux FUSE 或 virtio-fs 将 MCP 服务器挂载为本地只读文件系统，让 Shell 脚本直接调用 AI 能力
@@ -173,9 +174,8 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Memos — 碎片化灵感笔记**](/tools/memos.html)：轻量的带有本地数据主权的碎片化灵感速记与状态共享引擎。
 - [**Outline — 团队 Wiki 知识库**](/tools/outline.html)：开源且美观的团队 Wiki 与知识库平台，完美适配现代协作工作流。
 
-## 📂 实用与提效 (38)
+## 📂 实用与提效 (37)
 
-- [**Magnitude：把大模型专**](/tools/wx_20261217193756.html)：来自 YourwayAI 的优选资源与文章推荐
 - [**文译 Wenyi — 长篇小说AI翻译**](/tools/wx_20261211215848.html)：开源长文本与小说 AI 翻译桌面工具，支持全书语境构建、术语一致性检测、三稿流水线与证据驱动复核
 - [**Mister Download Manager — Rust版IDM**](/tools/wx_20261126232018.html)：纯 Rust 从零重写的开源下载管理器，像素级复刻 IDM 界面，支持 HTTP/BT/视频三合一与多连接加速
 - [**Fox — Markdown AI 伴读工具**](/tools/wx_20261126231652.html)：yourwayai 开源的 Markdown AI 伴读工具，提供 Zed 分栏阅读、零复制划选提问与透明 Token 预算管理

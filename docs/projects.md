@@ -9,7 +9,7 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 
 ---
 
-## 🤖 AI 与智能体 (95)
+## 🤖 AI 与智能体 (93)
 
 - [**Orchestrator — 编码Agent编排看板**](/tools/wx_20261217194605.html)：开源桌面工作区，为 25+ 编码 Agent 提供看板、Git Worktree 隔离、CI/Review 自动路由与手机遥控，把任务一路管到合并 PR
 - [**Magnitude — 消费级硬件跑 MoE**](/tools/wx_20261217193756.html)：开源 Rust 推理引擎：把稀疏 MoE 模型切成专家切片，在 GPU 显存、内存与 NVMe SSD 三级存储间流式调度，让普通 Mac/PC 也能跑 671B 大模型
@@ -82,13 +82,11 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Skills — AI 上下文约束**](/tools/wx_20260711124623.html)：解析 google/skills 项目，探讨如何通过结构化的 SKILL.md 规范约束 AI 编码行为，防范大模型幻觉并提供兜底策略。
 - [**Supervision — 统一视觉模型输出**](/tools/wx_20260623201519.html)：Roboflow supervision 是一个开源计算机视觉工具包，提供 sv.Detections 数据模型抹平模型差异，完美统一不同视觉模型的输出与后处理可视化标准。
 - [**Open Notebook — 本地化 NotebookLM 替代方案**](/tools/wx_20260612100000.html)：开源隐私优先的 NotebookLM 替代品 open-notebook，支持 18+ AI 供应商、多格式内容、专业播客生成与向量搜索，docker-compose 一键本地化部署。
-- [**Agent Reach — 联网脚手架**](/tools/wx_20260611155218.html)：告别付费 API 与 403 报错：Agent Reach 联网脚手架架构拆解，解决 AI 代理联网问题
 - [**Anthropic Agent Skills — AI 定制化时代**](/tools/wx_20260611154756.html)：Anthropic 开源 Agent Skills 参考库，基于 agentskills.io 标准，提供了大模型按需动态加载专有知识和工作流的官方实现参考。
 - [**NVIDIA Agent Skills — AI 助手精准接管**](/tools/wx_20260611153942.html)：NVIDIA 开源 Agent Skills，让 AI 助手精准接管 CUDA 与大模型开发，提供了一套官方验证过的外挂技能包，支持 24 条产品线的渐进式加载策略和极客级别的供应链安全验证
 - [**Nanobot — 港大轻量开源 Agent**](/tools/wx_20260605173904.html)：港大开源Nanobot：轻量级智能代理框架，完美集成MCP，解放你的生产力！
 - [**PilotDeck — Agent 生产力操作系统**](/tools/wx_20260605173728.html)：清华大学联合开源PilotDeck：Agent 时代的生产力操作系统，重塑 AI 工作流！
 - [**TuriX-CUA — 开源桌面自动化助手**](/tools/wx_20260605173551.html)：开源效率神器 TuriX-CUA：零成本打造 24 小时全能桌面助理！
-- [**Agentic Inbox — AI 智能收件箱**](/tools/wx_20260605173109.html)：Cloudflare开源Agentic Inbox：将AI嵌入私人邮箱，告别繁琐邮件处理！
 - [**VoxCPM2 — 未来语音大模型**](/tools/wx_20260605172524.html)：面壁×清华最新神作 VoxCPM2：用自然语言直接“凭空盲盒”设计音色，真正的未来语音大模型！
 - [**Next AI Draw.io — 本地 AI 交互画图**](/tools/wx_20260605172228.html)：Next AI Draw.io：AI 画图利器开源了！支持本地断网部署，自然语言生成架构图，逆天的“以图画图”能力，原生支持 MCP，多模型支持，版本控制等特性。
 - [**OmniVoice Studio — 本地 AI 配音**](/tools/wx_20260530171254.html)：GitHub 4K+ Star OmniVoice Studio：ElevenLabs 的终极开源平替，3秒克隆全语种人声！
@@ -107,7 +105,7 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Goose — 本地 AI 代理**](/tools/goose.html)：Block 出品的开源 AI Agent：不只是代码补全，而是能在你的机器上自主完成安装、执行、编辑和测试全流程的智能助手。
 - [**Hermes Agent — 开源 AI 代理**](/tools/hermes-agent.html)：搭载长程记忆存储与技能成长系统，能够跨平台接驳 MCP 的下一代开源 Agent 框架。
 
-## 🛠️ 系统与运维 (44)
+## 🛠️ 系统与运维 (43)
 
 - [**rustnet — 终端网络监控与归因**](/tools/wx_20261217200000.html)：Rust 写的终端网络监控器：eBPF/PKTAP/ETW 内核级进程归因、10+ 协议深度解析、Health 视图聚合失败模式，启动后自动降权沙箱化
 - [**Pit-Viper — 256MB小鸡专用轻量监控**](/tools/wx_20261217193537.html)：yourwayai 开源的纯 Go 自托管服务器与容器监控平台：Agent 默认只读、零监听端口，专为 256 MB 小内存 VPS 打造，内嵌 SQLite WAL
@@ -150,7 +148,6 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**optimizerDuck — 免费 Windows 调优神器**](/tools/wx_20260530171710.html)：GitHub热榜推荐：optimizerDuck，一款开源免费的Windows调优神器，助你一键拯救卡顿老电脑
 - [**DroidDesk — 轻松部署 Linux 桌面**](/tools/wx_20260530171455.html)：开源神器 DroidDesk：让闲置手机流畅运行VS Code与本地大模型！
 - [**Prometheus — 云原生监控**](/tools/wx_20260511214354.html)：GitHub高热 Prometheus：从0到1构建自动化监控预警体系，云原生开发者必备护身符！
-- [**Beszel — 轻量服务器监控**](/tools/beszel.html)：轻量级、极简的服务器和 Docker 容器监控面板，带历史数据与告警。
 - [**FluentFlyout — 电池弹窗美化**](/tools/fluentflyout.html)：Windows 11 上最美的开源媒体浮层应用，完美融合 Fluent 2 设计语言，比微软官方做得更好。
 - [**3x-ui — Xray 协议面板**](/tools/3x-ui.html)：支持目前最全代理通信协议与多出口配置的极客首选自建节点管理系统。
 

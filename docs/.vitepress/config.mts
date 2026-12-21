@@ -84,7 +84,7 @@ export default withPwa(defineConfig({
     // 网站左侧的分类侧边栏
     sidebar: [
       {
-        text: '🤖 AI 与智能体 (94)',
+        text: '🤖 AI 与智能体 (92)',
         collapsed: false,
         items: [
           { text: 'Jellyfish — AI 短剧生产工作台', link: '/tools/wx_20260518005533' },
@@ -104,13 +104,11 @@ export default withPwa(defineConfig({
           { text: 'OmniVoice Studio — 本地 AI 配音', link: '/tools/wx_20260530171254' },
           { text: 'Next AI Draw.io — 本地 AI 交互画图', link: '/tools/wx_20260605172228' },
           { text: 'VoxCPM2 — 未来语音大模型', link: '/tools/wx_20260605172524' },
-          { text: 'Agentic Inbox — AI 智能收件箱', link: '/tools/wx_20260605173109' },
           { text: 'TuriX-CUA — 开源桌面自动化助手', link: '/tools/wx_20260605173551' },
           { text: 'PilotDeck — Agent 生产力操作系统', link: '/tools/wx_20260605173728' },
           { text: 'Nanobot — 港大轻量开源 Agent', link: '/tools/wx_20260605173904' },
           { text: 'NVIDIA Agent Skills — AI 助手精准接管', link: '/tools/wx_20260611153942' },
           { text: 'Anthropic Agent Skills — AI 定制化时代', link: '/tools/wx_20260611154756' },
-          { text: 'Agent Reach — 联网脚手架', link: '/tools/wx_20260611155218' },
           { text: 'Open Notebook — 本地化 NotebookLM 替代方案', link: '/tools/wx_20260612100000' },
           { text: 'Supervision — 统一视觉模型输出标准', link: '/tools/wx_20260623201519' },
           { text: 'Skills — AI 上下文约束', link: '/tools/wx_20260711124623' },
@@ -184,11 +182,10 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '🛠️ 系统与运维 (43)',
+        text: '🛠️ 系统与运维 (42)',
         collapsed: false,
         items: [
           { text: '3x-ui — Xray 协议面板', link: '/tools/3x-ui' },
-          { text: 'Beszel — 轻量服务器监控', link: '/tools/beszel' },
           { text: 'Prometheus — 云原生监控', link: '/tools/wx_20260511214354' },
           { text: 'FluentFlyout — 电池弹窗美化', link: '/tools/fluentflyout' },
           { text: 'DroidDesk — 轻松部署 Linux 桌面', link: '/tools/wx_20260530171455' },

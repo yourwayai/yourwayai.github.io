@@ -84,7 +84,7 @@ export default withPwa(defineConfig({
     // 网站左侧的分类侧边栏
     sidebar: [
       {
-        text: '🤖 AI 与智能体 (92)',
+        text: '🤖 AI 与智能体 (93)',
         collapsed: false,
         items: [
           { text: 'Jellyfish — AI 短剧生产工作台', link: '/tools/wx_20260518005533' },
@@ -173,6 +173,7 @@ export default withPwa(defineConfig({
           { text: 'MuseLink — Muse本地连接器', link: '/tools/wx_20261130232431' },
           { text: 'Orca — 开源AI Agent IDE', link: '/tools/wx_20261130234311' },
           { text: 'mem0 — AI长期记忆层基础设施', link: '/tools/wx_20261211220406' },
+          { text: 'LlamaFactory — 零代码大模型微调', link: '/tools/wx_20261211220637' },
           { text: 'Apple Design Skill — 苹果设计技能包', link: '/tools/wx_20261217185946' },
           { text: 'mcpfs — MCP挂载为本地文件系统', link: '/tools/wx_20261217190201' },
           { text: 'LoopForge — 编码Agent交付流水线', link: '/tools/wx_20261217190329' },
@@ -182,7 +183,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '🛠️ 系统与运维 (42)',
+        text: '🛠️ 系统与运维 (43)',
         collapsed: false,
         items: [
           { text: '3x-ui — Xray 协议面板', link: '/tools/3x-ui' },
@@ -225,6 +226,7 @@ export default withPwa(defineConfig({
           { text: 'CrossDesk — 开源跨平台远程桌面', link: '/tools/wx_20261130234557' },
           { text: 'Sea-Otter — AI开发环境体检清理', link: '/tools/wx_20261211215339' },
           { text: 'OpenScreens — 苹果生态远程桌面', link: '/tools/wx_20261211215646' },
+          { text: 'OpenObserve — Rust开源可观测平台', link: '/tools/wx_20261211220525' },
           { text: 'Pit-Viper — 256MB小鸡专用轻量监控', link: '/tools/wx_20261217193537' },
           { text: 'rustnet — 终端网络监控与归因', link: '/tools/wx_20261217200000' }
         ]

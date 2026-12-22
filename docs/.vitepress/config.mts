@@ -234,7 +234,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '🔒 安全与隐私 (6)',
+        text: '🔒 安全与隐私 (7)',
         collapsed: false,
         items: [
           { text: '2FAuth — 自托管 2FA 令牌', link: '/tools/2fauth' },
@@ -242,7 +242,8 @@ export default withPwa(defineConfig({
           { text: 'Fcitx5 — 开源输入法', link: '/tools/wx_20260518005748' },
           { text: 'Bumblebee — 开源安全扫描工具', link: '/tools/wx_20260530171127' },
           { text: 'Nyxis — 授权安全后端框架', link: '/tools/wx_20261111122820' },
-          { text: 'Nutcracker — 本地API Key管家', link: '/tools/wx_20261211220022' }
+          { text: 'Nutcracker — 本地API Key管家', link: '/tools/wx_20261211220022' },
+          { text: 'NodeWarden — 零服务器密码库', link: '/tools/wx_20261222223627' }
         ]
       },
       {

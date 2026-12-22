@@ -153,8 +153,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**FluentFlyout — 电池弹窗美化**](/tools/fluentflyout.html)：Windows 11 上最美的开源媒体浮层应用，完美融合 Fluent 2 设计语言，比微软官方做得更好。
 - [**3x-ui — Xray 协议面板**](/tools/3x-ui.html)：支持目前最全代理通信协议与多出口配置的极客首选自建节点管理系统。
 
-## 🔒 安全与隐私 (6)
+## 🔒 安全与隐私 (7)
 
+- [**NodeWarden — 零服务器密码库**](/tools/wx_20261222223627.html)：NodeWarden 是兼容 Bitwarden 的自托管密码库服务端，可一键部署到 Cloudflare Workers，无需 VPS 与 Docker。支持 TOTP、Passkey、PWA 离线、WebDAV/S3 备份与邀请码多用户，适合个人家庭使用。
 - [**Nutcracker — 本地API Key管家**](/tools/wx_20261211220022.html)：yourwayai 开源的原生桌面 API Key 管家，基于 Tauri v2 + Rust 实现 AES-256-GCM 加密与零云锁定
 - [**Nyxis — 授权安全后端框架**](/tools/wx_20261111122820.html)：基于 Lean 4 与 Cedar 策略语言构建的授权安全后端框架，在编译期通过内核形式化证明杜绝越权访问与数据泄露。
 - [**Bumblebee — 开源安全扫描工具**](/tools/wx_20260530171127.html)：Perplexity开源Bumblebee：AI搜索巨头内部御用外挂，一行代码排查开发机隐藏风险！

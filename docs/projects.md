@@ -9,8 +9,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 
 ---
 
-## 🤖 AI 与智能体 (93)
+## 🤖 AI 与智能体 (94)
 
+- [**Obscura — Rust 无头浏览器**](/tools/wx_20261222214043.html)：Obscura 是 Rust + V8 自研的无头浏览器，单二进制仅 15 MB，原生 CDP 协议可直接对接 Puppeteer 与 Playwright，内置隐身反检测模式、渲染引擎与 MCP 服务器，支持 Docker 一键部署，适合爬虫抓取与 AI 自动化场景。
 - [**Orchestrator — 编码Agent编排看板**](/tools/wx_20261217194605.html)：开源桌面工作区，为 25+ 编码 Agent 提供看板、Git Worktree 隔离、CI/Review 自动路由与手机遥控，把任务一路管到合并 PR
 - [**Magnitude — 消费级硬件跑 MoE**](/tools/wx_20261217193756.html)：开源 Rust 推理引擎：把稀疏 MoE 模型切成专家切片，在 GPU 显存、内存与 NVMe SSD 三级存储间流式调度，让普通 Mac/PC 也能跑 671B 大模型
 - [**yoji — 键盘驱动的 AI 工作台**](/tools/wx_20261217193301.html)：firecrawl 开源的桌面工作台，把任务、日历、Slack/Asana 收件箱和 AI Agent 聚合进一个键盘驱动的窗口，后端 Convex 可自建、数据完全自控
@@ -173,10 +174,8 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Memos — 碎片化灵感笔记**](/tools/memos.html)：轻量的带有本地数据主权的碎片化灵感速记与状态共享引擎。
 - [**Outline — 团队 Wiki 知识库**](/tools/outline.html)：开源且美观的团队 Wiki 与知识库平台，完美适配现代协作工作流。
 
-## 📂 实用与提效 (40)
+## 📂 实用与提效 (38)
 
-- [**Obscura：Rust +**](/tools/wx_20261222214153.html)：来自 YourwayAI 的优选资源与文章推荐
-- [**Obscura — Rust 无头浏览器**](/tools/wx_20261222214043.html)：Obscura 是 Rust + V8 自研的无头浏览器，单二进制仅 15 MB，原生 CDP 协议可直接对接 Puppeteer 与 Playwright，内置隐身反检测模式、渲染引擎与 MCP 服务器，支持 Docker 一键部署，适合爬虫抓取与 AI 自动化场景。
 - [**pdf2epub-ai — 扫描PDF转EPUB 3**](/tools/wx_20261217194011.html)：开源 PDF 转可重排 EPUB 3 工具：快速视觉管线处理版式，可选视觉 LLM 逐页复核，专治跨页插图、页眉页脚与扫描版老书
 - [**文译 Wenyi — 长篇小说AI翻译**](/tools/wx_20261211215848.html)：开源长文本与小说 AI 翻译桌面工具，支持全书语境构建、术语一致性检测、三稿流水线与证据驱动复核
 - [**Mister Download Manager — Rust版IDM**](/tools/wx_20261126232018.html)：纯 Rust 从零重写的开源下载管理器，像素级复刻 IDM 界面，支持 HTTP/BT/视频三合一与多连接加速

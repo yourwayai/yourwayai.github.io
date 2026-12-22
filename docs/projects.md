@@ -106,8 +106,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Goose — 本地 AI 代理**](/tools/goose.html)：Block 出品的开源 AI Agent：不只是代码补全，而是能在你的机器上自主完成安装、执行、编辑和测试全流程的智能助手。
 - [**Hermes Agent — 开源 AI 代理**](/tools/hermes-agent.html)：搭载长程记忆存储与技能成长系统，能够跨平台接驳 MCP 的下一代开源 Agent 框架。
 
-## 🛠️ 系统与运维 (43)
+## 🛠️ 系统与运维 (44)
 
+- [**TailRemote — 浏览器远程桌面**](/tools/wx_20261222223149.html)：TailRemote 是仅 0.5 MB 的纯原生远程桌面宿主端，无 Electron 与 WebView，自研 TailRTC 引擎支持硬件 HEVC 120fps，经 Tailscale P2P 浏览器直连，支持 macOS、Windows 与 Linux，AGPL-3.0 开源。
 - [**rustnet — 终端网络监控与归因**](/tools/wx_20261217200000.html)：Rust 写的终端网络监控器：eBPF/PKTAP/ETW 内核级进程归因、10+ 协议深度解析、Health 视图聚合失败模式，启动后自动降权沙箱化
 - [**Pit-Viper — 256MB小鸡专用轻量监控**](/tools/wx_20261217193537.html)：yourwayai 开源的纯 Go 自托管服务器与容器监控平台：Agent 默认只读、零监听端口，专为 256 MB 小内存 VPS 打造，内嵌 SQLite WAL
 - [**OpenObserve — Rust开源可观测平台**](/tools/wx_20261211220525.html)：Rust 重写的开源可观测性平台，采用 Parquet + S3 原生架构与 OpenTelemetry 支持，大幅降低存储成本

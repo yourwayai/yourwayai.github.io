@@ -9,8 +9,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 
 ---
 
-## 🤖 AI 与智能体 (94)
+## 🤖 AI 与智能体 (95)
 
+- [**AgentBus — 编码Agent统一网关**](/tools/wx_20261222223907.html)：跨厂商编码 Agent 中间件：给 Claude Code、Codex、Gemini 等装上统一网关，模型调用全留痕、成本全可视、Agent 间可互发任务，支持 Direct/Copy/Sandbox 隔离
 - [**Obscura — Rust 无头浏览器**](/tools/wx_20261222214043.html)：Obscura 是 Rust + V8 自研的无头浏览器，单二进制仅 15 MB，原生 CDP 协议可直接对接 Puppeteer 与 Playwright，内置隐身反检测模式、渲染引擎与 MCP 服务器，支持 Docker 一键部署，适合爬虫抓取与 AI 自动化场景。
 - [**Orchestrator — 编码Agent编排看板**](/tools/wx_20261217194605.html)：开源桌面工作区，为 25+ 编码 Agent 提供看板、Git Worktree 隔离、CI/Review 自动路由与手机遥控，把任务一路管到合并 PR
 - [**Magnitude — 消费级硬件跑 MoE**](/tools/wx_20261217193756.html)：开源 Rust 推理引擎：把稀疏 MoE 模型切成专家切片，在 GPU 显存、内存与 NVMe SSD 三级存储间流式调度，让普通 Mac/PC 也能跑 671B 大模型
@@ -176,9 +177,8 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Memos — 碎片化灵感笔记**](/tools/memos.html)：轻量的带有本地数据主权的碎片化灵感速记与状态共享引擎。
 - [**Outline — 团队 Wiki 知识库**](/tools/outline.html)：开源且美观的团队 Wiki 与知识库平台，完美适配现代协作工作流。
 
-## 📂 实用与提效 (40)
+## 📂 实用与提效 (39)
 
-- [**AgentBus：给 Clau**](/tools/wx_20261222223907.html)：来自 YourwayAI 的优选资源与文章推荐
 - [**nodriver — 免驱动异步爬虫**](/tools/wx_20261222223415.html)：nodriver 是 undetected-chromedriver 官方继任者，免驱动全异步直连 CDP，默认绕过 Cloudflare 与 hCaptcha 反爬，两行代码即可采集渲染后页面。
 - [**pdf2epub-ai — 扫描PDF转EPUB 3**](/tools/wx_20261217194011.html)：开源 PDF 转可重排 EPUB 3 工具：快速视觉管线处理版式，可选视觉 LLM 逐页复核，专治跨页插图、页眉页脚与扫描版老书
 - [**文译 Wenyi — 长篇小说AI翻译**](/tools/wx_20261211215848.html)：开源长文本与小说 AI 翻译桌面工具，支持全书语境构建、术语一致性检测、三稿流水线与证据驱动复核

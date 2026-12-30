@@ -231,8 +231,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**AI 订阅 — 支付宝付款全攻略**](/tools/wx_20260419212858.html)：2026最新保姆级教程：无需海外信用卡，使用支付宝直接订阅海外顶级 AI 大模型（ChatGPT Plus、Claude Pro、Gemini Advanced），合租独享可选，附10%专属优惠码与避坑指南。
 - [**熊猫速汇 — 跨境汇款攻略**](/tools/wx_20260419212801.html)：跨境支付与手续费减免的独家福利资源分享。
 
-## 🎨 设计与极客 (13)
+## 🎨 设计与极客 (14)
 
+- [**GNM — 开源3D头部模型**](/tools/wx_20261230152207.html)：Google 开源的参数化 3D 头部模型 GNM，含身份、表情、头部姿态与眼球转动，连眼球、上下牙和舌头都完成建模，支持 NumPy/PyTorch/JAX 后端与单图 3D 头部预测，Apache 2.0 可商用。
 - [**Rune — 原生GPU渲染Rust UI**](/tools/wx_20261211215500.html)：原生 GPU 渲染的跨平台 Rust UI 框架，全栈自研渲染器/文本/布局/弹簧，原生支持无头模式供 AI Agent 驱动
 - [**SeeCode — AI 原生图表渲染引擎**](/tools/wx_20261030000656.html)：专为 AI Agent 设计的轻量级可视化规范与渲染引擎，仅需少量 JSON 即可极速生成交互式架构图与图表
 - [**bolt-slides — 交互式 React 幻灯片框架**](/tools/wx_20261005114716.html)：StackBlitz 开源的 React 交互式幻灯片开发框架，支持活数据交互、3D 模型渲染、代码运行与 AI 协作生成

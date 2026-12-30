@@ -324,7 +324,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '🎨 设计与极客 (13)',
+        text: '🎨 设计与极客 (14)',
         collapsed: false,
         items: [
           { text: 'Penpot — 开源设计工具', link: '/tools/penpot' },
@@ -339,7 +339,8 @@ export default withPwa(defineConfig({
           { text: 'kumo — Cloudflare 开源设计系统', link: '/tools/wx_20260922150348' },
           { text: 'bolt-slides — 交互式 React 幻灯片框架', link: '/tools/wx_20261005114716' },
           { text: 'SeeCode — AI 原生图表渲染引擎', link: '/tools/wx_20261030000656' },
-          { text: 'Rune — 原生GPU渲染Rust UI', link: '/tools/wx_20261211215500' }
+          { text: 'Rune — 原生GPU渲染Rust UI', link: '/tools/wx_20261211215500' },
+          { text: 'GNM — 开源3D头部模型', link: '/tools/wx_20261230152207' }
         ]
       },
       {

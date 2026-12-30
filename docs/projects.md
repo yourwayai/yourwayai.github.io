@@ -9,8 +9,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 
 ---
 
-## 🤖 AI 与智能体 (96)
+## 🤖 AI 与智能体 (97)
 
+- [**Hallmark — 前端反AI味打分**](/tools/wx_20261230151823.html)：Together AI 开源 Hallmark 技能包，为 Claude Code、Cursor、Codex 生成的前端页面逐条打分。内置 50 套主题参考与 sloplint 静态检查器，零依赖即可检出 AI 味套路，实测部署与打分实录。
 - [**AgentRun — 智能体操作系统**](/tools/wx_20261230150750.html)：Parcha 开源的 AgentRun 为 Claude Code、Codex 等 Agent Harness 加上自改进经验沉淀、持久化断点续跑与 Mission Control 控制平面，跑一次学一次，宕机不丢任务，Token 成本越用越低，支持云端、本地一键启动与自托管部署。
 - [**AgentBus — 编码Agent统一网关**](/tools/wx_20261222223907.html)：跨厂商编码 Agent 中间件：给 Claude Code、Codex、Gemini 等装上统一网关，模型调用全留痕、成本全可视、Agent 间可互发任务，支持 Direct/Copy/Sandbox 隔离
 - [**Obscura — Rust 无头浏览器**](/tools/wx_20261222214043.html)：Obscura 是 Rust + V8 自研的无头浏览器，单二进制仅 15 MB，原生 CDP 协议可直接对接 Puppeteer 与 Playwright，内置隐身反检测模式、渲染引擎与 MCP 服务器，支持 Docker 一键部署，适合爬虫抓取与 AI 自动化场景。

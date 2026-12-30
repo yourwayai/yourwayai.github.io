@@ -180,8 +180,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 - [**Memos — 碎片化灵感笔记**](/tools/memos.html)：轻量的带有本地数据主权的碎片化灵感速记与状态共享引擎。
 - [**Outline — 团队 Wiki 知识库**](/tools/outline.html)：开源且美观的团队 Wiki 与知识库平台，完美适配现代协作工作流。
 
-## 📂 实用与提效 (39)
+## 📂 实用与提效 (40)
 
+- [**Ghost Downloader — 全能下载器**](/tools/wx_20261230152011.html)：Ghost Downloader 是基于 PySide6 的开源下载器，支持 HTTP、BT/磁力链、FTP、M3U8、eD2k 与 B站/YouTube 等站点，覆盖 Windows、macOS、Linux 与 Android，并内置命令行模式可在无显示器服务器上运行。
 - [**nodriver — 免驱动异步爬虫**](/tools/wx_20261222223415.html)：nodriver 是 undetected-chromedriver 官方继任者，免驱动全异步直连 CDP，默认绕过 Cloudflare 与 hCaptcha 反爬，两行代码即可采集渲染后页面。
 - [**pdf2epub-ai — 扫描PDF转EPUB 3**](/tools/wx_20261217194011.html)：开源 PDF 转可重排 EPUB 3 工具：快速视觉管线处理版式，可选视觉 LLM 逐页复核，专治跨页插图、页眉页脚与扫描版老书
 - [**文译 Wenyi — 长篇小说AI翻译**](/tools/wx_20261211215848.html)：开源长文本与小说 AI 翻译桌面工具，支持全书语境构建、术语一致性检测、三稿流水线与证据驱动复核

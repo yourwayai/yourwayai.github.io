@@ -120,7 +120,9 @@ def get_available_categories():
     try:
         with open(config_path, 'r', encoding='utf-8') as f:
             content = f.read()
-            matches = re.findall(r"text:\s*'([^'()]+?)(?:\s+\(\d+\))?'", content)
+            # 只匹配带计数的分类标题（如 text: '🤖 AI 与智能体 (99)'），
+            # 避免把侧边栏条目标签（text: 'ToolName — 描述'）误当成分类
+            matches = re.findall(r"text:\s*'([^'()]+?)\s*\(\d+\)'", content)
             return [m.strip() for m in matches if m.strip()]
     except Exception as e:
         print(f"Failed to read categories from config: {e}")
@@ -274,7 +276,8 @@ def update_config(info, filename, category, short_title):
     new_item = f"{{ text: '{short_title}', link: '/tools/{filename}' }}"
     
     escap = re.escape(category)
-    pattern = rf"(text:\s*'{escap}.*?'.*?items:\s*\[)(.*?)(\])"
+    # 仅匹配带计数的分类标题行，防止误匹配到侧边栏条目并跨分类插入
+    pattern = rf"(text:\s*'{escap}\s*\(\d+\)'.*?items:\s*\[)(.*?)(\])"
     
     match = re.search(pattern, content, flags=re.DOTALL)
     if match:

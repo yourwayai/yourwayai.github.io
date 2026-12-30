@@ -84,7 +84,7 @@ export default withPwa(defineConfig({
     // 网站左侧的分类侧边栏
     sidebar: [
       {
-        text: '🤖 AI 与智能体 (95)',
+        text: '🤖 AI 与智能体 (96)',
         collapsed: false,
         items: [
           { text: 'Jellyfish — AI 短剧生产工作台', link: '/tools/wx_20260518005533' },
@@ -181,7 +181,8 @@ export default withPwa(defineConfig({
           { text: 'Magnitude — 消费级硬件跑 MoE', link: '/tools/wx_20261217193756' },
           { text: 'Orchestrator — 编码Agent编排看板', link: '/tools/wx_20261217194605' },
           { text: 'Obscura — Rust 无头浏览器', link: '/tools/wx_20261222214043' },
-          { text: 'AgentBus — 编码Agent统一网关', link: '/tools/wx_20261222223907' }
+          { text: 'AgentBus — 编码Agent统一网关', link: '/tools/wx_20261222223907' },
+          { text: 'AgentRun — 智能体操作系统', link: '/tools/wx_20261230150750' }
         ]
       },
       {

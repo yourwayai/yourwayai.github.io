@@ -341,7 +341,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '🍿 影音与娱乐 (7)',
+        text: '🍿 影音与娱乐 (8)',
         collapsed: false,
         items: [
           { text: 'Jellyfin — 自建私人影院', link: '/tools/jellyfin' },
@@ -350,7 +350,8 @@ export default withPwa(defineConfig({
           { text: 'Antra — 跨平台无损本地音乐库构建器', link: '/tools/wx_20260727160923' },
           { text: 'Lap — 离线优先本地 AI 相册', link: '/tools/wx_20260928192021' },
           { text: 'explainroo — AI 讲解视频生成工具', link: '/tools/wx_20261015095706' },
-          { text: 'StreamLingo — 直播实时字幕翻译', link: '/tools/wx_20261030001519' }
+          { text: 'StreamLingo — 直播实时字幕翻译', link: '/tools/wx_20261030001519' },
+          { text: 'ytm-rs — 原生音乐客户端', link: '/tools/wx_20261230151638' }
         ]
       }
     ],

@@ -186,7 +186,7 @@ export default withPwa(defineConfig({
         ]
       },
       {
-        text: '🛠️ 系统与运维 (44)',
+        text: '🛠️ 系统与运维 (45)',
         collapsed: false,
         items: [
           { text: '3x-ui — Xray 协议面板', link: '/tools/3x-ui' },
@@ -232,7 +232,8 @@ export default withPwa(defineConfig({
           { text: 'OpenObserve — Rust开源可观测平台', link: '/tools/wx_20261211220525' },
           { text: 'Pit-Viper — 256MB小鸡专用轻量监控', link: '/tools/wx_20261217193537' },
           { text: 'rustnet — 终端网络监控与归因', link: '/tools/wx_20261217200000' },
-          { text: 'TailRemote — 浏览器远程桌面', link: '/tools/wx_20261222223149' }
+          { text: 'TailRemote — 浏览器远程桌面', link: '/tools/wx_20261222223149' },
+          { text: 'CasaOS — 家庭云系统', link: '/tools/wx_20261230151454' }
         ]
       },
       {

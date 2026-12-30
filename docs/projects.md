@@ -9,8 +9,9 @@ description: YourwayAI 收录的所有优质开源项目、极客工具与技术
 
 ---
 
-## 🤖 AI 与智能体 (98)
+## 🤖 AI 与智能体 (99)
 
+- [**ZeroChrome — 视频渲染引擎**](/tools/wx_20261230152524.html)：ZeroChrome 号称用 337KB 原生 ELF 替代 1GB 的 Chromium 加 Node 做视频渲染，实测四条命令仅 TSX 预览跑通，其余三条卡在作者本机路径，Rattle 编译器与 AnTT 证明器均未发布。
 - [**A2UI — 生成式 UI 协议**](/tools/wx_20261230152359.html)：A2UI 是开源生成式 UI 协议，v1.0 已稳定，用 JSON Schema 约束模型只能输出白名单组件，界面即数据而非代码，支持邻接表增量更新、双向数据绑定与 React、Flutter 等六端原生渲染，适合 AI Agent 动态界面开发。
 - [**Hallmark — 前端反AI味打分**](/tools/wx_20261230151823.html)：Together AI 开源 Hallmark 技能包，为 Claude Code、Cursor、Codex 生成的前端页面逐条打分。内置 50 套主题参考与 sloplint 静态检查器，零依赖即可检出 AI 味套路，实测部署与打分实录。
 - [**AgentRun — 智能体操作系统**](/tools/wx_20261230150750.html)：Parcha 开源的 AgentRun 为 Claude Code、Codex 等 Agent Harness 加上自改进经验沉淀、持久化断点续跑与 Mission Control 控制平面，跑一次学一次，宕机不丢任务，Token 成本越用越低，支持云端、本地一键启动与自托管部署。
